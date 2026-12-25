@@ -1,31 +1,165 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Priyan C, frontend developer and startup builder"></picture>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e293b&height=180&section=header&text=Priyan%20C&fontSize=42&fontColor=60a5fa&animation=fadeIn&fontAlignY=35&desc=Frontend%20Developer%20%7C%20Startup%20Builder%20%7C%20Creative%20Technologist&descAlignY=58&descAlign=50"/>
 
-<br><br>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=60A5FA&center=true&vCenter=true&width=900&lines=Building+modern+digital+products;Frontend+Developer+from+India;Focused+on+AI-powered+platforms;Creating+startup-oriented+solutions;Designing+clean+and+impactful+UI%2FUX"/>
 
-I design and build modern web products, from first sketch to launch.<br>
-Based in India, currently building <a href="https://editlyn.vercel.app">Editlyn</a>.
+</div>
 
-<br>
+---
 
-<a href="https://priyanc.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" width="180" alt="Portfolio"></picture></a>
-<a href="https://linkedin.com/in/cpriyan"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" width="180" alt="LinkedIn"></picture></a>
-<a href="mailto:cpriyan2009@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" width="180" alt="Email"></picture></a>
+# About Me
 
-<br>
+Hi, I'm **Priyan** — a frontend developer and startup-focused builder from India.
 
-### Work
+I enjoy creating modern digital products, AI-powered platforms, and visually engaging web experiences with strong attention to UI/UX, branding, and performance. My primary interest lies in building scalable products that solve meaningful real-world problems.
 
-<a href="https://editlyn.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-editlyn-dark.svg"><img src="assets/work-editlyn-light.svg" width="410" alt="Editlyn: AI-powered collaboration platform connecting creators and editors"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-village-dark.svg"><img src="assets/work-village-light.svg" width="410" alt="Village Support Platform: a digital ecosystem for rural community support"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-debatex-dark.svg"><img src="assets/work-debatex-light.svg" width="410" alt="DebateX: modern debate and discussion platform for students"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-regifted-dark.svg"><img src="assets/work-regifted-light.svg" width="410" alt="Regifted: platform connecting donors with charities efficiently"></picture>
+I am passionate about the intersection of:
+- Technology
+- Product Design
+- Startups
+- Creativity
+- AI & Automation
 
-<br>
+---
 
-### Stack
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="HTML, CSS, JavaScript, React, Next.js, Tailwind, Node.js, Firebase, MongoDB, Postgres, Python, Java, C, C++, Git, GitHub, Figma, VS Code"></picture>
+# Featured Projects
+
+| Project | Description |
+|---------|-------------|
+| **Editlyn** | AI-powered collaboration platform connecting creators and editors |
+| **Village Support Platform** | Digital ecosystem focused on rural community support |
+| **DebateX** | Modern debate and discussion platform for students |
+| **Regifted** | Platform connecting donors with charities efficiently |
+
+---
+
+# Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,javascript,react,nextjs,tailwind,nodejs,firebase,mongodb,postgres,python,java,c,cpp,git,github,figma,vscode&theme=dark" style="border-radius:20px;" />
+
+</div>
+
+---
+
+# Development Tools
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Editor-VS_Code-111827?style=for-the-badge&logo=visualstudiocode&logoColor=3b82f6&labelColor=0f172a" />
+<img src="https://img.shields.io/badge/Design-Figma-111827?style=for-the-badge&logo=figma&logoColor=f24e1e&labelColor=0f172a" />
+<img src="https://img.shields.io/badge/Deployment-Vercel-111827?style=for-the-badge&logo=vercel&logoColor=ffffff&labelColor=0f172a" />
+<img src="https://img.shields.io/badge/Version_Control-Git-111827?style=for-the-badge&logo=git&logoColor=f97316&labelColor=0f172a" />
+
+</div>
+
+---
+
+# 📊 GitHub Stats: 
+<br></br>
+<div align="center"> 
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Priyan404&show_icons=true&theme=tokyonight&hide_border=true" height="170"/> 
+
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Priyan404&layout=compact&theme=tokyonight&hide_border=true" height="170"/> 
+  </div> 
+<br></br>
+---
+
+# Contribution Activity
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Priyan404&bg_color=0d1117&color=60a5fa&line=60a5fa&point=ffffff&area=true&hide_border=true"/>
+
+</div>
+
+---
+
+# GitHub Streak
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Priyan404&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=60a5fa&ring=60a5fa&currStreakLabel=60a5fa"/>
+
+</div>
+
+---
+
+# GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Priyan404&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=7"/>
+
+</div>
+
+---
+
+# Connect With Me
+
+<div align="center">
+
+<a href="https://linkedin.com/in/cpriyan">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:cpriyan2009@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Priyan404">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://priyanc.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=firefox&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+# Developer Philosophy
+
+```javascript
+const priyan = {
+    focus: [
+        "Frontend Engineering",
+        "AI-powered Products",
+        "Startup Development",
+        "Modern UI/UX"
+    ],
+
+    currentlyBuilding: [
+        "Editlyn",
+        "Startup SaaS Platforms",
+        "Creative Web Applications"
+    ],
+
+    philosophy: "Build products that are clean, scalable, and impactful."
+};
+```
+
+---
+
+# 2026 Goals
+
+- Launch production-ready SaaS products
+- Strengthen full-stack development skills
+- Build AI-integrated platforms
+- Collaborate with global developers
+- Create highly polished user experiences
+- Grow a strong technical portfolio
+
+---
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e293b,100:0f172a&height=120&section=footer"/>
+
+### Building modern products with design, technology, and creativity.
 
 </div>
